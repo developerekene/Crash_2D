@@ -1,0 +1,6 @@
+{
+  "name": "Crash",
+  "description": "A fast-paced 2D arcade highway dodging game where you steer left and right to survive incoming traffic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

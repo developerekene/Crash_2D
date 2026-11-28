@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Crash</string>
+    <string name="tagline">DODGE THE TRAFFIC. SURVIVE THE HIGHWAY.</string>
+    <string name="action_race_now">RACE NOW</string>
+    <string name="action_race_again">RACE AGAIN</string>
+    <string name="action_resume">RESUME</string>
+    <string name="action_restart">RESTART</string>
+    <string name="action_menu">MAIN MENU</string>
+    <string name="label_best_score">BEST</string>
+    <string name="label_best_time">RECORD TIME</string>
+    <string name="label_runs">RUNS</string>
+    <string name="label_score">SCORE</string>
+    <string name="label_time">TIME</string>
+    <string name="label_near_misses">NEAR MISSES</string>
+    <string name="label_new_record">NEW RECORD!</string>
+    <string name="label_paused">PAUSED</string>
+    <string name="label_wipeout">CRASHED!</string>
+    <string name="label_dodge_guide">Tap LEFT or RIGHT to weave past Cars, Trucks &amp; Motorcycles</string>
+    <string name="cd_steer_left">Steer Left</string>
+    <string name="cd_steer_right">Steer Right</string>
+    <string name="cd_pause">Pause Game</string>
+    <string name="cd_sound_toggle">Toggle Sound Effects</string>
+    <string name="cd_haptics_toggle">Toggle Vibration Feedback</string>
+    <string name="cd_hero_banner">Crash arcade highway artwork</string>
+</resources>
